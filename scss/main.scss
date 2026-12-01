@@ -1,0 +1,20 @@
+body {
+    background-color: #5A2967;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 1rem;
+}
+
+.test {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    flex-wrap: wrap;
+    gap: 1rem;
+    max-width: 100%;
+    width: 100%;
+}
+
+.my-image {
+    max-width: 100%;
+}
