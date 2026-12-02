@@ -1,12 +1,12 @@
 import { entities } from "./cards.js";
+import { leaders } from "./cards.js";
+import { threats } from "./cards.js";
 
-console.log(entities);
-
-entities.forEach( function(entity, index) {
-    // if (entity.faction != "Void") return;
+threats.forEach( function(threat, index) {
+    // if (leader.faction != "Void") return;
     const img = document.createElement('img');
-    img.src = './img/entities/' + entity.id + '.png';
-    img.alt = entity.name;
+    img.src = './img/threats/' + threat.id + '.png';
+    img.alt = threat.name;
     // img.height = 500;
     img.className = 'my-image';
 
