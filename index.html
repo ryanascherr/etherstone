@@ -7,7 +7,69 @@
     <title>Etherstone Card Database</title>
 </head>
 <body>
-    <div class="test"></div>
+    <h1>Etherstone Database</h1>
+    <nav class="tab-nav">
+        <button class="active js_entities js_tab">Entities</button>
+        <button class="js_leaders js_tab">Leaders</button>
+        <button class="js_threats js_tab">Threats</button>
+    </nav>
+
+    <div class="tab tab-entities">
+        <div class="filters">
+            <div class="filters__filter">
+                <h2>Order By...</h2>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_order-type js_htl" type="checkbox" id="htl" name="checkbox" value="1">
+                        <label class="filters__label" for="htl">Highest to Lowest</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_order-type js_lth" type="checkbox" id="lth" name="checkbox" value="1">
+                        <label class="filters__label" for="lth">Lowest to Highest</label>
+                    </li>
+                </ul>
+                <hr>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_order js_name" type="checkbox" id="name" name="checkbox" value="1">
+                        <label class="filters__label" for="name">Name</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_order js_cost" type="checkbox" id="cost" name="checkbox" value="1">
+                        <label class="filters__label" for="cost">
+                            Cost
+                            <img class="filters__icon filters__icon--circle" src="./img/icons/icon_void-etherstone.png" alt="health icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_order js_points" type="checkbox" id="points" name="checkbox" value="1">
+                        <label class="filters__label" for="points">
+                            Points
+                            <img class="filters__icon filters__icon--circle" src="./img/icons/icon_points.png" alt="speed icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_order js_faction" type="checkbox" id="faction" name="checkbox" value="1">
+                        <label class="filters__label" for="faction">Faction</label>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="results-box">
+        <span class="js_results-number">
+    </div>
+
+    <div class="entities"></div>
+
+    <div class="modal">
+        <span class="modal__close-btn">X</span>
+        <div class="modal__content">
+            <img class="modal__img" src="" alt="">
+        </div>
+    </div>
+
     <script type="module" src="./scripts/script.js"></script>
 </body>
 </html>
