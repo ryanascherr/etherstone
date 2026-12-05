@@ -469,7 +469,7 @@ export let entities = [
         hasCounterIcon: true,
         hasSelfCounter: true,
         diceTrigger: [5, 6],
-        hasRitualSynergy: true,
+        hasTechnologySynergy: true,
         hasEachInPlayCard: true,
         hasDefeat: true,
         hasStrengthModifier: true,

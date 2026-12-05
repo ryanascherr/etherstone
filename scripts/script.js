@@ -3,14 +3,14 @@ import { leaders } from "./cards.js";
 import { threats } from "./cards.js";
 import { openModal, closeModal } from "./modalControl.js";
 import { manageInputs } from "./inputControl.js";
-// import { getAndSetFilters } from "./getAndSetFilters.js";
+import { getAndSetFilters } from "./getAndSetFilters.js";
 import { getAndSetOrder } from "./getAndSetOrder.js";
 import { placeEntities } from "./placeEntities.js";
 let filters = document.querySelectorAll(".js_criteria");
 
 
 let array = entities;
-// array = getAndSetFilters(array);
+array = getAndSetFilters(array);
 array = getAndSetOrder(array);
 placeEntities(array);
 displayResultsCount();
@@ -32,7 +32,7 @@ function prepareForCardPlacement() {
     let entityContainer = document.querySelector(".entities");
     entityContainer.innerHTML = "";
     let array = entities;
-    // array = getAndSetFilters(array);
+    array = getAndSetFilters(array);
     array = getAndSetOrder(array);
     placeEntities(array);
     displayResultsCount();
