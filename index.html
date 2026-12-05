@@ -38,14 +38,14 @@
                         <input class="filters__input js_criteria js_order js_cost" type="checkbox" id="cost" name="checkbox" value="1">
                         <label class="filters__label" for="cost">
                             Cost
-                            <img class="filters__icon" src="./img/icons/icon_void-etherstone.png" alt="health icon">
+                            <img class="filters__icon" src="./img/icons/icon_void-etherstone.png" alt="cost icon">
                         </label>
                     </li>
                     <li class="filters__list-item">
                         <input class="filters__input js_criteria js_order js_points" type="checkbox" id="points" name="checkbox" value="1">
                         <label class="filters__label" for="points">
                             Points
-                            <img class="filters__icon" src="./img/icons/icon_points.png" alt="speed icon">
+                            <img class="filters__icon" src="./img/icons/icon_points.png" alt="points icon">
                         </label>
                     </li>
                     <li class="filters__list-item">
@@ -55,7 +55,7 @@
                 </ul>
             </div>
             <div class="filters__filter">
-                <h2>Is a...</h2>
+                <h2>Type</h2>
                 <ul class="filters__list">
                     <li class="filters__list-item">
                         <input checked class="filters__input js_criteria js_type js_follower" type="checkbox" id="follower" name="checkbox" value="1">
@@ -77,6 +77,145 @@
                             Ritual
                             <img class="filters__icon" src="./img/icons/icon_ritual.png" alt="ritual icon">
                         </label>
+                    </li>
+                </ul>
+                <hr>
+                <h2>Has This Trigger</h2>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_instant" type="checkbox" id="instant" name="checkbox" value="1">
+                        <label class="filters__label" for="instant">
+                            Instant
+                            <img class="filters__icon" src="./img/icons/icon_trigger-instant.png" alt="instant trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_pre-cast" type="checkbox" id="pre-cast" name="checkbox" value="1">
+                        <label class="filters__label" for="pre-cast">
+                            Pre-Cast
+                            <img class="filters__icon" src="./img/icons/icon_trigger-pre-cast.png" alt="pre-cast trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_persistent" type="checkbox" id="persistent" name="checkbox" value="1">
+                        <label class="filters__label" for="persistent">
+                            Persistent
+                            <img class="filters__icon" src="./img/icons/icon_trigger-persistent.png" alt="persistent trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_end-game" type="checkbox" id="end-game" name="checkbox" value="1">
+                        <label class="filters__label" for="end-game">
+                            End Game
+                            <img class="filters__icon" src="./img/icons/icon_trigger-end-game.png" alt="end game trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_attack" type="checkbox" id="attack" name="checkbox" value="1">
+                        <label class="filters__label" for="attack">
+                            Attack
+                            <img class="filters__icon" src="./img/icons/icon_trigger-attack.png" alt="attack trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_dice-number" type="checkbox" id="dice-number" name="checkbox" value="1">
+                        <label class="filters__label" for="dice-number">
+                            Dice Number
+                            <img class="filters__icon" src="./img/icons/icon_trigger-dice-number.png" alt="dice number trigger icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_trigger js_dice-color" type="checkbox" id="dice-color" name="checkbox" value="1">
+                        <label class="filters__label" for="dice-color">
+                            Dice Color
+                            <img class="filters__icon" src="./img/icons/icon_trigger-dice-color.png" alt="dice color trigger icon">
+                        </label>
+                    </li>
+                </ul>
+            </div>
+            <div class="filters__filter">
+                <h2>Has This Icon</h2>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_counter" type="checkbox" id="counter" name="checkbox" value="1">
+                        <label class="filters__label" for="counter">
+                            Counter
+                            <img class="filters__icon" src="./img/icons/icon_counter.png" alt="counter icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_health" type="checkbox" id="health" name="checkbox" value="1">
+                        <label class="filters__label" for="health">
+                            Health
+                            <img class="filters__icon" src="./img/icons/icon_health.png" alt="health icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_points-icon" type="checkbox" id="points-icon" name="checkbox" value="1">
+                        <label class="filters__label" for="points-icon">
+                            Points
+                            <img class="filters__icon" src="./img/icons/icon_points.png" alt="points icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_strength" type="checkbox" id="strength" name="checkbox" value="1">
+                        <label class="filters__label" for="strength">
+                            Strength
+                            <img class="filters__icon" src="./img/icons/icon_strength.png" alt="strength icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_recall" type="checkbox" id="recall" name="checkbox" value="1">
+                        <label class="filters__label" for="recall">
+                            Recall
+                            <img class="filters__icon" src="./img/icons/icon_recall.png" alt="recall icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_destroy" type="checkbox" id="destroy" name="checkbox" value="1">
+                        <label class="filters__label" for="destroy">
+                            Destroy
+                            <img class="filters__icon" src="./img/icons/icon_destroy.png" alt="destroy icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_ready" type="checkbox" id="ready" name="checkbox" value="1">
+                        <label class="filters__label" for="ready">
+                            Ready
+                            <img class="filters__icon" src="./img/icons/icon_ready.png" alt="ready icon">
+                        </label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_icon js_exhaust" type="checkbox" id="exhaust" name="checkbox" value="1">
+                        <label class="filters__label" for="exhaust">
+                            Exhaust
+                            <img class="filters__icon" src="./img/icons/icon_exhaust.png" alt="exhaust icon">
+                        </label>
+                    </li>
+                </ul>
+            </div>
+            <div class="filters__filter">
+                <h2>Faction</h2>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_exalted" type="checkbox" id="exalted" name="checkbox" value="1">
+                        <label class="filters__label" for="exalted">Exalted</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_limbic" type="checkbox" id="limbic" name="checkbox" value="1">
+                        <label class="filters__label" for="limbic">Limbic</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_luminary" type="checkbox" id="luminary" name="checkbox" value="1">
+                        <label class="filters__label" for="luminary">Luminary</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_whisperer" type="checkbox" id="whisperer" name="checkbox" value="1">
+                        <label class="filters__label" for="whisperer">Whisperer</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_void" type="checkbox" id="void" name="checkbox" value="1">
+                        <label class="filters__label" for="void">Void</label>
                     </li>
                 </ul>
             </div>
