@@ -7,20 +7,6 @@ export function getAndSetFilters(array) {
     return array;
 }
 
-function getTypes(array) {
-    let follower = document.querySelector(".js_follower").checked;
-    let technology = document.querySelector(".js_technology").checked;
-    let ritual = document.querySelector(".js_ritual").checked;
-
-    array = array.filter(entity =>
-        (follower && entity.type === "Follower") ||
-        (technology && entity.type === "Technology") ||
-        (ritual && entity.type === "Ritual")
-    );
-
-    return array;
-}
-
 function getTriggers(array) {
     let instant = document.querySelector(".js_instant").checked;
     let preCast = document.querySelector(".js_pre-cast").checked;
@@ -94,27 +80,53 @@ function getIcons(array) {
 }
 
 function getFactions(array) {
-    let exalted = document.querySelector(".js_exalted").checked;
-    let limbic = document.querySelector(".js_limbic").checked;
-    let luminary = document.querySelector(".js_luminary").checked;
-    let whisperer = document.querySelector(".js_whisperer").checked;
-    let voidVar = document.querySelector(".js_void").checked;
+    let selectedFactionsArray = [];
 
-    if (!exalted) {
-        array = array.filter(entity => entity.faction !== "Exalted");
-    }
-    if (!limbic) {
-        array = array.filter(entity => entity.faction !== "Limbic");
-    }
-    if (!luminary) {
-        array = array.filter(entity => entity.faction !== "Luminary");
-    }
-    if (!whisperer) {
-        array = array.filter(entity => entity.faction !== "Whisperer");
-    }
-    if (!voidVar) {
-        array = array.filter(entity => entity.faction !== "Void");
+    if (document.querySelector(".js_exalted").checked) {
+        selectedFactionsArray.push("Exalted");
     }
 
-    return array;
+    if (document.querySelector(".js_limbic").checked) {
+        selectedFactionsArray.push("Limbic");
+    }
+
+    if (document.querySelector(".js_luminary").checked) {
+        selectedFactionsArray.push("Luminary");
+    }
+
+    if (document.querySelector(".js_whisperer").checked) {
+        selectedFactionsArray.push("Whisperer");
+    }
+
+    if (document.querySelector(".js_void").checked) {
+        selectedFactionsArray.push("Void");
+    }
+
+    if (selectedFactionsArray.length === 0) {
+        return array;
+    }
+
+    return array.filter(entity => selectedFactionsArray.includes(entity.faction));
+}
+
+function getTypes(array) {
+    let selectedTypesArray = [];
+
+    if (document.querySelector(".js_follower").checked) {
+        selectedTypesArray.push("Follower");
+    }
+
+    if (document.querySelector(".js_technology").checked) {
+        selectedTypesArray.push("Technology");
+    }
+
+    if (document.querySelector(".js_ritual").checked) {
+        selectedTypesArray.push("Ritual");
+    }
+
+    if (selectedTypesArray.length === 0) {
+        return array;
+    }
+
+    return array.filter(entity => selectedTypesArray.includes(entity.type));
 }

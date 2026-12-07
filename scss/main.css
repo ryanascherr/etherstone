@@ -47,7 +47,7 @@
 }
 @media only screen and (min-width: 1200px) {
   .filters {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
   }
 }
 .filters__filter {

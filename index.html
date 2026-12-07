@@ -17,18 +17,19 @@
     <div class="tab tab-entities">
         <div class="filters">
             <div class="filters__filter">
-                <h2>Order By...</h2>
+                <h2>Order From...</h2>
                 <ul class="filters__list">
                     <li class="filters__list-item">
                         <input checked class="filters__input js_criteria js_order-type js_htl" type="checkbox" id="htl" name="checkbox" value="1">
-                        <label class="filters__label" for="htl">Highest to Lowest</label>
+                        <label class="filters__label" for="htl">High to Low</label>
                     </li>
                     <li class="filters__list-item">
                         <input class="filters__input js_criteria js_order-type js_lth" type="checkbox" id="lth" name="checkbox" value="1">
-                        <label class="filters__label" for="lth">Lowest to Highest</label>
+                        <label class="filters__label" for="lth">Low to High</label>
                     </li>
                 </ul>
                 <hr>
+                <h2>Order By...</h2>
                 <ul class="filters__list">
                     <li class="filters__list-item">
                         <input checked class="filters__input js_criteria js_order js_name" type="checkbox" id="name" name="checkbox" value="1">
@@ -55,31 +56,64 @@
                 </ul>
             </div>
             <div class="filters__filter">
+                <h2>Faction</h2>
+                <ul class="filters__list">
+                    <li class="filters__list-item">
+                        <input checked class="filters__input js_criteria js_faction js_all-factions" type="checkbox" id="all-factions" name="checkbox" value="1">
+                        <label class="filters__label" for="all-factions">All</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_faction js_exalted" type="checkbox" id="exalted" name="checkbox" value="1">
+                        <label class="filters__label" for="exalted">Exalted</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_faction js_limbic" type="checkbox" id="limbic" name="checkbox" value="1">
+                        <label class="filters__label" for="limbic">Limbic</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_faction js_luminary" type="checkbox" id="luminary" name="checkbox" value="1">
+                        <label class="filters__label" for="luminary">Luminary</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_faction js_whisperer" type="checkbox" id="whisperer" name="checkbox" value="1">
+                        <label class="filters__label" for="whisperer">Whisperer</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_faction js_void" type="checkbox" id="void" name="checkbox" value="1">
+                        <label class="filters__label" for="void">Void</label>
+                    </li>
+                </ul>
+                <hr>
                 <h2>Type</h2>
                 <ul class="filters__list">
                     <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_type js_follower" type="checkbox" id="follower" name="checkbox" value="1">
+                        <input checked class="filters__input js_criteria js_type js_all-types" type="checkbox" id="all-types" name="checkbox" value="1">
+                        <label class="filters__label" for="all-types">All</label>
+                    </li>
+                    <li class="filters__list-item">
+                        <input class="filters__input js_criteria js_type js_follower" type="checkbox" id="follower" name="checkbox" value="1">
                         <label class="filters__label" for="follower">
                             Follower
                             <img class="filters__icon" src="./img/icons/icon_follower.png" alt="follower icon">
                         </label>
                     </li>
                     <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_type js_technology" type="checkbox" id="technology" name="checkbox" value="1">
+                        <input class="filters__input js_criteria js_type js_technology" type="checkbox" id="technology" name="checkbox" value="1">
                         <label class="filters__label" for="technology">
                             Technology
                             <img class="filters__icon" src="./img/icons/icon_technology.png" alt="technology icon">
                         </label>
                     </li>
                     <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_type js_ritual" type="checkbox" id="ritual" name="checkbox" value="1">
+                        <input class="filters__input js_criteria js_type js_ritual" type="checkbox" id="ritual" name="checkbox" value="1">
                         <label class="filters__label" for="ritual">
                             Ritual
                             <img class="filters__icon" src="./img/icons/icon_ritual.png" alt="ritual icon">
                         </label>
                     </li>
                 </ul>
-                <hr>
+            </div>
+            <div class="filters__filter">
                 <h2>Has This Trigger</h2>
                 <ul class="filters__list">
                     <li class="filters__list-item">
@@ -191,31 +225,6 @@
                             Exhaust
                             <img class="filters__icon" src="./img/icons/icon_exhaust.png" alt="exhaust icon">
                         </label>
-                    </li>
-                </ul>
-            </div>
-            <div class="filters__filter">
-                <h2>Faction</h2>
-                <ul class="filters__list">
-                    <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_faction js_exalted" type="checkbox" id="exalted" name="checkbox" value="1">
-                        <label class="filters__label" for="exalted">Exalted</label>
-                    </li>
-                    <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_faction js_limbic" type="checkbox" id="limbic" name="checkbox" value="1">
-                        <label class="filters__label" for="limbic">Limbic</label>
-                    </li>
-                    <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_faction js_luminary" type="checkbox" id="luminary" name="checkbox" value="1">
-                        <label class="filters__label" for="luminary">Luminary</label>
-                    </li>
-                    <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_faction js_whisperer" type="checkbox" id="whisperer" name="checkbox" value="1">
-                        <label class="filters__label" for="whisperer">Whisperer</label>
-                    </li>
-                    <li class="filters__list-item">
-                        <input checked class="filters__input js_criteria js_faction js_void" type="checkbox" id="void" name="checkbox" value="1">
-                        <label class="filters__label" for="void">Void</label>
                     </li>
                 </ul>
             </div>

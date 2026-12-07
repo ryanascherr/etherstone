@@ -5,6 +5,12 @@ export function manageInputs(clickedInput) {
     if (clickedInput.classList.contains("js_order-type")) {
         manageOrderTypeInputs(clickedInput);
     }
+    if (clickedInput.classList.contains("js_faction")) {
+        manageFactionInputs(clickedInput);
+    }
+    if (clickedInput.classList.contains("js_type")) {
+        manageTypeInputs(clickedInput);
+    }
 }
 
 function manageOrderInputs(clickedInput) {
@@ -19,4 +25,26 @@ function manageOrderTypeInputs(clickedInput) {
         input.checked = false;
     });
     clickedInput.checked = true;
+}
+
+function manageFactionInputs(clickedInput) {
+    if (clickedInput.classList.contains("js_all-factions")) {
+        document.querySelectorAll(".js_faction").forEach(input => {
+            input.checked = false;
+        });
+        clickedInput.checked = true;
+    } else {
+        document.querySelector(".js_all-factions").checked = false;
+    }
+}
+
+function manageTypeInputs(clickedInput) {
+    if (clickedInput.classList.contains("js_all-types")) {
+        document.querySelectorAll(".js_type").forEach(input => {
+            input.checked = false;
+        });
+        clickedInput.checked = true;
+    } else {
+        document.querySelector(".js_all-types").checked = false;
+    }
 }
