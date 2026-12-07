@@ -24,7 +24,6 @@
 .entities__entity {
   width: 100%;
   transition: transform 0.15s;
-  border-radius: 15px;
   max-width: 100%;
 }
 .entities__entity:hover {
