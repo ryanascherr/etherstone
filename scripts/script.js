@@ -15,7 +15,7 @@ array = getAndSetOrder(array);
 placeEntities(array);
 displayResultsCount();
 function displayResultsCount() {
-    let entityContainer = document.querySelector(".entities");
+    let entityContainer = document.querySelector(".js_cards-entities");
     let resultCount = entityContainer.childElementCount;
     let resultsElem = document.querySelector(".js_results-number");
     resultsElem.textContent = resultCount + " Entities Found";
@@ -29,7 +29,7 @@ filters.forEach(function(filter, index){
 })
 
 function prepareForCardPlacement() {
-    let entityContainer = document.querySelector(".entities");
+    let entityContainer = document.querySelector(".js_cards-entities");
     entityContainer.innerHTML = "";
     let array = entities;
     array = getAndSetFilters(array);
@@ -41,7 +41,7 @@ function prepareForCardPlacement() {
 // If element is a card, open modal showing that card
 document.body.addEventListener('click', (e) => {
     let element = e.target;
-    if (element.classList.contains("entities__entity")) {
+    if (element.classList.contains("cards__card")) {
         let src = element.getAttribute('src');
         openModal(src);
     }
@@ -66,5 +66,36 @@ document.documentElement.addEventListener('keyup', (e) => {
 
     if (shouldCloseModal) {
         closeModal();
+    }
+});
+
+// When a tab is clicked, hide all tab containers then show the correct one
+document.body.addEventListener('click', function(event) {
+    if (event.target.classList.contains("js_tab")) {
+        let tabElems = document.querySelectorAll(".js_tab");
+        let tabContainers = document.querySelectorAll(".tab")
+        let entitiesTab = document.querySelector(".tab-entities");
+        let leadersTab = document.querySelector(".tab-leaders");
+        let threatsTab = document.querySelector(".tab-threats");
+
+        tabElems.forEach((tab) => {
+            tab.classList.remove("active");
+        });
+
+        event.target.classList.add("active");
+
+        tabContainers.forEach((tabContainer) => {
+            tabContainer.classList.add("hidden");
+        });
+
+        if (event.target.classList.contains("js_entities")) {
+            entitiesTab.classList.remove("hidden");
+        }
+        if (event.target.classList.contains("js_leaders")) {
+            leadersTab.classList.remove("hidden");
+        }
+        if (event.target.classList.contains("js_threats")) {
+            threatsTab.classList.remove("hidden");
+        }
     }
 });

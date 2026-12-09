@@ -1,4 +1,4 @@
-@import "_entities.scss";
+@import "_cards.scss";
 @import "_filters.scss";
 @import "_modal.scss";
 @import "_tab-nav.scss";
@@ -24,6 +24,15 @@ h6 {
 
 h1 {
     margin-bottom: 1.5rem;
+}
+
+h3 {
+    margin-bottom: 1rem;
+}
+
+.tab-leaders h2,
+.tab-threats h2 {
+    margin-bottom: 1rem;
 }
 
 ul {
