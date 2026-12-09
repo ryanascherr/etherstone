@@ -8,7 +8,6 @@ import { getAndSetOrder } from "./getAndSetOrder.js";
 import { placeEntities } from "./placeEntities.js";
 let filters = document.querySelectorAll(".js_criteria");
 
-
 let array = entities;
 array = getAndSetFilters(array);
 array = getAndSetOrder(array);

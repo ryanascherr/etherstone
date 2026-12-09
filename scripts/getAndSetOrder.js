@@ -3,7 +3,7 @@ export function getAndSetOrder(array) {
     let cost = document.querySelector(".js_cost").checked;
     let points = document.querySelector(".js_points").checked;
     let highToLow = document.querySelector(".js_htl").checked;
-    let faction = document.querySelector(".js_faction").checked;
+    let faction = document.querySelector(".js_faction-order").checked;
 
     if (name) {
         array = orderByName(array, highToLow);
@@ -79,9 +79,17 @@ function orderByFaction(array, highToLow) {
     let entitiesByFaction = [];
 
     if (highToLow) {
-        entitiesByFaction = array;
+        entitiesByFaction = array.sort((a, b) => {
+            if (a.faction < b.faction) return -1;
+            if (a.faction > b.faction) return 1;
+            return 0;
+        });
     } else {
-        entitiesByFaction = array.reverse();
+        entitiesByFaction = array.sort((b, a) => {
+            if (a.faction < b.faction) return -1;
+            if (a.faction > b.faction) return 1;
+            return 0;
+        });
     }
 
     return entitiesByFaction;

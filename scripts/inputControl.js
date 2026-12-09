@@ -36,6 +36,19 @@ function manageFactionInputs(clickedInput) {
     } else {
         document.querySelector(".js_all-factions").checked = false;
     }
+
+    let allFactionInputs = document.querySelectorAll(".js_faction");
+
+    let areAnyChecked = false;
+    allFactionInputs.forEach(input => {
+        if (input.checked) {
+            areAnyChecked = true;
+        }
+    })
+
+    if (!areAnyChecked) {
+        document.querySelector(".js_all-factions").checked = true;
+    }
 }
 
 function manageTypeInputs(clickedInput) {
@@ -46,5 +59,18 @@ function manageTypeInputs(clickedInput) {
         clickedInput.checked = true;
     } else {
         document.querySelector(".js_all-types").checked = false;
+    }
+
+    let allTypeInputs = document.querySelectorAll(".js_type");
+
+    let areAnyChecked = false;
+    allTypeInputs.forEach(input => {
+        if (input.checked) {
+            areAnyChecked = true;
+        }
+    })
+
+    if (!areAnyChecked) {
+        document.querySelector(".js_all-types").checked = true;
     }
 }
