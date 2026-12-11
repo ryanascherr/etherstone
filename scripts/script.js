@@ -98,3 +98,14 @@ document.body.addEventListener('click', function(event) {
         }
     }
 });
+
+document.body.addEventListener('click', (e) => {
+    let element = e.target;
+    if (element.classList.contains("js_dice-number")) {
+        if (element.checked) {
+            document.querySelector(".js_dice-number-container").classList.remove("hidden");
+        } else {
+            document.querySelector(".js_dice-number-container").classList.add("hidden");
+        }
+    }
+});

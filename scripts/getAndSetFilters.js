@@ -13,8 +13,8 @@ function getTriggers(array) {
     let persistent = document.querySelector(".js_persistent").checked;
     let endGame = document.querySelector(".js_end-game").checked;
     let attack = document.querySelector(".js_attack").checked;
-    let diceNumber = document.querySelector(".js_dice-number").checked;
     let diceColor = document.querySelector(".js_dice-color").checked;
+    let diceNumber = document.querySelector(".js_dice-number").checked;
 
     if (instant) {
         array = array.filter(entity => entity.hasInstantTrigger);
@@ -31,12 +31,37 @@ function getTriggers(array) {
     if (attack) {
         array = array.filter(entity => entity.hasAttackTrigger);
     }
-    if (diceNumber) {
-        array = array.filter(entity => Array.isArray(entity.diceTrigger));
-    }
     if (diceColor) {
         array = array.filter(entity => typeof entity.diceTrigger === "string");
     }
+    if (diceNumber) {
+        array = handleDiceNumber(array);
+        // array = array.filter(entity => Array.isArray(entity.diceTrigger));
+    }
+
+    return array;
+}
+
+function handleDiceNumber(array) {
+    let one = document.querySelector(".js_dn1").checked;
+    let two = document.querySelector(".js_dn2").checked;
+    let three = document.querySelector(".js_dn3").checked;
+    let four = document.querySelector(".js_dn4").checked;
+    let five = document.querySelector(".js_dn5").checked;
+    let six = document.querySelector(".js_dn6").checked;
+    let arrayOfNum = [];
+
+    if (one) arrayOfNum.push(1);
+    if (two) arrayOfNum.push(2);
+    if (three) arrayOfNum.push(3);
+    if (four) arrayOfNum.push(4);
+    if (five) arrayOfNum.push(5);
+    if (six) arrayOfNum.push(6);
+
+    array = array.filter(entity =>
+        Array.isArray(entity.diceTrigger) &&
+        entity.diceTrigger.some(num => arrayOfNum.includes(num))
+    );
 
     return array;
 }
